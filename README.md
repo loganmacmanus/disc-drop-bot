@@ -10,12 +10,14 @@
 
 Disc Drop is the arcade's match-3 game. You swap two neighbouring discs to line up 3 or more of a kind. Longer lines and chain combos score more. The game ends at 999,999 points, when you press Quit, or when no swap can clear anything. You get 1 Tix per 500 points.
 
-| Goal | Why pick it |
-|---|---|
-| **100K** | A quick game, about 200 Tix |
-| **250K** | About 500 Tix |
-| **500K** | Unlocks the **Ace Disc Saddle** in the Arcade Shop (about 1,000 Tix) |
-| **MAX** | 999,999 unlocks the **Expert Disc Saddle** (about 2,000 Tix) |
+| Goal | Why pick it | Time per game |
+|---|---|---|
+| **100K** | A quick game, about 200 Tix | ~4 min |
+| **250K** | About 500 Tix | ~10 min |
+| **500K** | Unlocks the **Ace Disc Saddle** in the Arcade Shop (about 1,000 Tix) | ~20 min |
+| **MAX** | 999,999 unlocks the **Expert Disc Saddle** (about 2,000 Tix) | ~40 min |
+
+Times are based on a real 100K game: 103,400 points in 79 moves and 4.1 minutes, with "Play like a human" on.
 
 When the score reaches your goal, the bot clicks **Quit** so the score and Tix count. With **MAX** it plays until the game ends on its own at 999,999. It can also play several games in a row and press **F** at the machine to start the next one. Each game costs 250 Loomicoins.
 
