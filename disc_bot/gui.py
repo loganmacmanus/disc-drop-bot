@@ -174,7 +174,7 @@ class App:
                           insertbackground=TEXT, font=self.f_body, justify="center",
                           command=self._save)
         spin.pack(side="right")
-        self._check(opt, self.auto, "Start the next game for me",
+        self._check(opt, self.auto, "Start the next game automatically",
                     "Presses F at the machine. Each game costs 250 Loomicoins")
         self._check(opt, self.human, "Play like a human",
                     "Thinking pauses, curved mouse drags, short breaks")
